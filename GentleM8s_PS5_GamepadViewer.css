@@ -1,0 +1,78 @@
+/*
+  Gentle M8-inspired edit for the Gamepad Viewer PS5/DS4 skin.
+  Keeps the original controller artwork and live input mapping.
+*/
+
+/* Base skin: subtle charcoal/pink ambient glow */
+.controller.ds4 {
+  filter: drop-shadow(0 0 9px rgba(238, 130, 198, .18));
+}
+
+/* Face buttons: preserve the original sprite art; add pink edge glow on press */
+.ds4 .button {
+  filter: drop-shadow(0 0 2px rgba(240, 145, 207, .18));
+  transition: filter .08s ease, opacity .08s ease;
+}
+.ds4 .button.pressed {
+  filter:
+    drop-shadow(0 0 4px #f6b2df)
+    drop-shadow(0 0 10px rgba(240, 125, 197, .95))
+    brightness(1.35);
+}
+
+/* D-pad */
+.ds4 .face {
+  filter: drop-shadow(0 0 2px rgba(240, 145, 207, .12));
+}
+.ds4 .face.pressed {
+  filter:
+    drop-shadow(0 0 5px #f6b2df)
+    drop-shadow(0 0 11px rgba(240, 125, 197, .9))
+    brightness(1.35);
+}
+
+/* Analog sticks: pink-white illuminated rim when moved/clicked */
+.ds4 .stick {
+  filter: drop-shadow(0 0 3px rgba(255, 190, 231, .45));
+}
+.ds4 .stick.pressed {
+  filter:
+    drop-shadow(0 0 5px #fff0fa)
+    drop-shadow(0 0 12px #ed83c5)
+    brightness(1.25);
+}
+
+/* L2 / R2 triggers */
+.ds4 .trigger {
+  filter: drop-shadow(0 0 4px rgba(240, 130, 200, .35));
+}
+.ds4 .trigger.pressed {
+  opacity: 1 !important;
+  filter:
+    drop-shadow(0 0 5px #ffe4f5)
+    drop-shadow(0 0 13px #ed83c5)
+    brightness(1.35);
+}
+
+/* L1 / R1 bumpers */
+.ds4 .bumper {
+  filter: drop-shadow(0 0 3px rgba(240, 130, 200, .25));
+}
+.ds4 .bumper.pressed {
+  opacity: 1 !important;
+  filter:
+    drop-shadow(0 0 5px #ffe4f5)
+    drop-shadow(0 0 13px #ed83c5)
+    brightness(1.4);
+}
+
+/* Touchpad and center buttons */
+.ds4 .touchpad.pressed,
+.ds4 .meta.pressed,
+.ds4 .back.pressed,
+.ds4 .start.pressed {
+  filter:
+    drop-shadow(0 0 5px #ffe4f5)
+    drop-shadow(0 0 12px #ed83c5)
+    brightness(1.3);
+}
